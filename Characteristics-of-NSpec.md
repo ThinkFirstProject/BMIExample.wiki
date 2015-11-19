@@ -14,4 +14,6 @@ Even dough I have stated that there won’t be differentiated between good and b
 
 In the image below, you can see an example of the implementation of executable specs in NSpec, where the GWT syntax is emulated(GWT in the output rapport).
 
-![Image: Execuatble specifications in NSpec](https://github.com/ThinkFirstProject/BMIExample/blob/master/_images/image.png)
+_Image: Executable specifications in NSpec_
+
+![Image: Executable specifications in NSpec](https://github.com/ThinkFirstProject/BMIExample/blob/master/_images/image.png)
