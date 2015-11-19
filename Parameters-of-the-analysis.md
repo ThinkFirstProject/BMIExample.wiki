@@ -2,9 +2,13 @@ It is very difficult to objectively quantify the quality of a BDD tool, because 
 
 So in which way are the tools “compared” to one and other? The roots of BDD lie in TDD(Test Driven Development) . And as the name states, the development is fuelled by tests. In BDD the development is fuelled by specifications, which we want to make executable as tests, but in a more readable manner. This means that the rules for TDD and agile still apply. A common used practice in TDD is working by the V-model, where we have several development stages that have their own kind of software tests.
 
+_Figure 2: V-model_
+
 ![Figure 2: V-model](https://github.com/ThinkFirstProject/BMIExample/blob/master/_images/fig2.png)
 
 And by using this model we generate a set of tests which can be stacked as follows:
+
+_Figure 3: Pyramid of automated tests_
 
 ![Figure 3: Pyramid of automated tests](https://github.com/ThinkFirstProject/BMIExample/blob/master/_images/fig3.png)
 
