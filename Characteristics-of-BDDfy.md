@@ -10,9 +10,13 @@ It is also possible to inject variables, just as easy as in specflow. But inject
 
 In the image below you view an example of implementing an executable specification in BDDfy.
 
+_Image 5: Writing specification in BDDfy_
+
 ![Image 5: Writing specification in BDDfy](https://github.com/ThinkFirstProject/BMIExample/blob/master/_images/image5.png)
 
 BDDfy uses its own test runner and allows you to create a html output report of your tests. It is also possible to connect any test runner to BDDfy in a simple way. Just write the specifications in any test environment(nUnit, MS-test, ...) and run that test runner to get the result. Which makes it very flexible. Below you can find an image of the output result:
+
+_Image 6: Html report by BDDfy_
 
 ![Image 6: Html report by BDDfy](https://github.com/ThinkFirstProject/BMIExample/blob/master/_images/image6.png)
 
