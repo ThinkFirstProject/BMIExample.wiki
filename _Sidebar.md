@@ -1,6 +1,5 @@
 [Home](https://github.com/ThinkFirstProject/BMIExample/wiki)
-
-[Intro](https://github.com/ThinkFirstProject/BMIExample/wiki/Intro)  
+ 
 [Description of research-project](https://github.com/ThinkFirstProject/BMIExample/wiki/Description-of-research-project)  
 [Parameters of the analysis](https://github.com/ThinkFirstProject/BMIExample/wiki/Parameters-of-the-analysis)  
 [Support tools](https://github.com/ThinkFirstProject/BMIExample/wiki/Support-tools)  
